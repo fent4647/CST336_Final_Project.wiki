@@ -59,4 +59,4 @@ Develop a system that will help automate a manually written sunday school system
 
 
 # Mock Up
-![System Mock Up](https://drive.google.com/file/d/0B3jC9b9iu4OOVFZ1T2pXcGxqYTJpWXpZd1lWbUFjekt2V3ZN/view?usp=sharing)
+[MockUp Image](https://drive.google.com/file/d/0B3jC9b9iu4OOVFZ1T2pXcGxqYTJpWXpZd1lWbUFjekt2V3ZN/view?usp=sharing)
