@@ -123,5 +123,9 @@ Develop a system that will help automate a manually written sunday school system
 # Mock Up
 [MockUp Image](https://drive.google.com/file/d/0B3jC9b9iu4OOVFZ1T2pXcGxqYTJpWXpZd1lWbUFjekt2V3ZN/view?usp=sharing)
 
-Unit Testing: 
-We will be using Phpunit.de. Using this testing ..  test our 
+# Testing
+Black Box Testing
+
+#UML
+![UML Diagrams](https://drive.google.com/file/d/0B3jC9b9iu4OOa1VGSFVkekVfNUk/view?usp=sharing)						
+
