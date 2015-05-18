@@ -1,4 +1,4 @@
-Welcome to the CST336_Final_Project wiki!
+# Welcome to the CST336_Final_Project wiki!
 
 # Vision Document
 
@@ -126,6 +126,17 @@ Develop a system that will help automate a manually written sunday school system
 # Testing
 Black Box Testing
 
-#UML
-![UML Diagrams](https://drive.google.com/file/d/0B3jC9b9iu4OOa1VGSFVkekVfNUk/view?usp=sharing)						
+# UML
+[UML Diagrams](https://drive.google.com/file/d/0B3jC9b9iu4OOa1VGSFVkekVfNUk/view?usp=sharing)
 
+# Planning
+Pivotal Tracker was used to manage the collaborative planning and assignment tasks for this project.
+Tasks and User Stories were created by the project manager for the client needs. They were then scored on difficulty and implementation. Group Members were then assigned a task who then reported by. The task were approved by the configuration manager.
+
+# Configuration Manager
+Thane Fenton took the role of configuration manager. Being the lead engineer, he knew what the project was capable of being integrated properly. All changes needed approval before pushing to the main branch.
+
+# Automated Build Process and CI
+Heroku was used to build the application using build scripts. When a github push was deployed, Heroku was then called to build the application. This took care of the continuous integration(CI). As members integrated their branches to the master, Heroku and Github took care of it. 
+
+				
